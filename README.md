@@ -25,11 +25,6 @@ Get the latest version from the **[Releases page](../../releases/latest)**.
 The app isn't code-signed, so the first time you run it Windows may say
 *"Windows protected your PC"*. Click **More info**, then **Run anyway**.
 
-### Android
-
-1. Download the `.apk` on your phone or tablet (64-bit Android).
-2. Open it, and allow installs from your browser or file manager when Android asks.
-
 ## How it plays
 
 - **Play:** set up the board as usual. The app tells you where the detectives and
